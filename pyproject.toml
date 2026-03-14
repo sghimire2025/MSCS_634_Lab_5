@@ -1,0 +1,14 @@
+[project]
+name = "lab5"
+version = "0.1.0"
+description = "Clustering Techniques Using DBSCAN and Hierarchical Clustering"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pandas",
+    "numpy",
+    "matplotlib",
+    "scikit-learn",
+    "scipy",
+    "jupyterlab",
+]
